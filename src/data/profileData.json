@@ -1,0 +1,19 @@
+{
+  "user": {
+    "firstName": "Δωροθέα",
+    "lastName": "Στράκαρη",
+    "role": "HR Manager",
+    "username": "DS",
+    "email": "dorothea.strakari@company.com",
+    "mobile": "6933333333",
+    "afm": "123456789",
+    "adt": "ΑΒΓ 123456",
+    "accessLevel": "Administrator",
+    "passwordMasked": "****************"
+  },
+  "company": {
+    "employees": 1500,
+    "availableBalance": 10500,
+    "termsUrl": "https://example.com/terms"
+  }
+}

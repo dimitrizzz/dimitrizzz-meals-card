@@ -1,0 +1,134 @@
+.pc-card {
+    position: relative;
+    padding: 12px;
+    cursor: pointer;
+    margin: 10px;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    background-color: #f5f7fb;
+    transition: all 0.2s ease-in-out;
+}
+
+.pc-card:hover {
+    box-shadow: 0 6px 16px rgba(0,0,0,0.10);
+    background-color: #F3F4F6;
+}
+
+.pc-content {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+}
+
+.pc-toprow {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    width: 100%;
+}
+
+/* Avatar */
+.pc-avatar {
+    width: 40px;
+    height: 40px;
+    display: grid;
+    place-items: center;
+    border-radius: 9999px;
+    background: #e5ecf9;
+    color: #4b5563;
+    font-weight: 600;
+    font-size: 14px;
+    flex-shrink: 0;
+}
+
+
+.pc-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-left: 8px;
+    flex: 1;
+    min-width: 0;
+    width: 100%;
+}
+
+/* Status */
+.pc-status {
+    display: inline-flex;
+    align-items: center;
+    border-radius: 9999px;
+    background: #ecfdf5;
+    color: #047857;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 2px 8px;
+    margin-left: auto;
+}
+
+/* Τίτλος */
+.pc-title {
+    font-weight: 600;
+    color: #111827;
+    font-size: 15px;
+    line-height: 1.25;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.pc-subtitle {
+    color: #6b7280;
+    font-size: 12px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+/* Βέλος */
+.pc-arrow {
+    width: 20px;
+    height: 20px;
+    color: #9ca3af;
+    transition: color 0.15s ease;
+    margin-left: auto;
+    flex-shrink: 0;
+}
+
+.pc-card:hover .pc-arrow {
+    color: #374151;
+}
+
+/* Compact mode (collapsed) */
+.pc-card--compact {
+    border: none !important;
+    box-shadow: none; =
+    background-color: transparent;
+    margin: 6px;
+    padding: 6px;
+}
+
+.pc-card--compact .pc-content {
+    gap: 0;
+}
+
+.pc-card--compact .pc-toprow {
+    justify-content: center;
+    gap: 0;
+}
+
+.pc-card--compact .pc-avatar {
+    width: 40px;
+    height: 40px;
+    font-size: 12px;
+}
+
+.pc-card--compact .pc-status,
+.pc-card--compact .pc-text,
+.pc-card--compact .pc-arrow {
+    display: none !important;
+}
